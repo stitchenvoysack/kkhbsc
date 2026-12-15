@@ -1,0 +1,5 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Scripting requirements
+tinydb
+# Blockchain wallet
+web3==7.16.0

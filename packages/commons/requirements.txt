@@ -1,0 +1,11 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Setup requirements
+numpy
+
+# Commons requirements
+cryptography
+sortedcontainers
+requests
+pydantic
+
+aiohttp>=3.9.5

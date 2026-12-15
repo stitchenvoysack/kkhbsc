@@ -1,0 +1,8 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+import octobot_flow.repositories.exchange.trades_repository as trades_repository_import
+
+
+class SimulatedTradesRepository(trades_repository_import.TradesRepository):
+
+    async def fetch_trades(self, symbols: list[str]) -> list[dict]:
+        return []

@@ -1,0 +1,3 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# async http requests
+aiohttp>=3.9.5

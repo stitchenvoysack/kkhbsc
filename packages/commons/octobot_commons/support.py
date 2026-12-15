@@ -1,0 +1,30 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+#  Drakkar-Software OctoBot
+#  Copyright (c) Drakkar-Software, All rights reserved.
+#
+#  This library is free software; you can redistribute it and/or
+#  modify it under the terms of the GNU Lesser General Public
+#  License as published by the Free Software Foundation; either
+#  version 3.0 of the License, or (at your option) any later version.
+#
+#  This library is distributed in the hope that it will be useful,
+#  but WITHOUT ANY WARRANTY; without even the implied warranty of
+#  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+#  Lesser General Public License for more details.
+#
+#  You should have received a copy of the GNU Lesser General Public
+#  License along with this library.
+import abc
+
+
+class Support:
+    """
+    Abstract class to be implemented when using supports
+    """
+
+    @abc.abstractmethod
+    def is_supporting(self) -> bool:
+        """
+        Return True when supporting
+        """
+        raise NotImplementedError
